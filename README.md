@@ -60,9 +60,3 @@ Opening `index.html` directly in a browser also works.
 | Healthcare Big Data Analysis | Python, Hadoop, PySpark, Data Processing |
 | SQL Migrator (group project) | Python, MySQL, PostgreSQL, HTML, CSS |
 | NASA Ghost Explorer | Python, HTML, CSS, JavaScript, NASA/PDS datasets |
-
-## Contact
-
-- Email: pmayookha@gmail.com
-- LinkedIn: https://www.linkedin.com/in/mayookha-k-a0265532a
-- GitHub: https://github.com/Mayookha-k
