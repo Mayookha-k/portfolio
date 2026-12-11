@@ -1,8 +1,8 @@
 # Mayookha K. | Personal Portfolio
 
-A responsive personal portfolio website for **Mayookha K.**, a third-year B.Tech (Computer Science and Engineering, Data Science) student at St. Thomas College of Engineering and Technology, Kannur, Kerala.
+A responsive personal portfolio website of mine( **Mayookha K.**), a third-year B.Tech (Computer Science and Engineering, Data Science) student at St. Thomas College of Engineering and Technology, Kannur, Kerala.
 
-Built with plain **HTML, CSS and JavaScript**. No frameworks, no Node.js, no build step.
+Built with plain **HTML, CSS and JavaScript**. No frameworks, no Node.js.
 
 ## Sections
 
@@ -46,13 +46,6 @@ python -m http.server 8000
 4. Open `http://localhost:8000` in your browser.
 
 Opening `index.html` directly in a browser also works.
-
-## Publish on GitHub Pages
-
-1. Upload `index.html`, `style.css`, `main.js` and `README.md` to the top level of a repository.
-2. Go to **Settings > Pages**.
-3. Under **Branch**, choose `main` and `/ (root)`, then save.
-4. The site appears at `https://mayookha-k.github.io/<repository-name>/` after a minute or two.
 
 ## Customising
 
